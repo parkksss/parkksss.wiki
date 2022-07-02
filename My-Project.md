@@ -1,12 +1,13 @@
 <br>
 
-# 산길
+# 산길 (팀프로젝트)
 
 - 전국 등산인을 위한 등산모임 및 맵트랙킹 서비스
 - react와 axios, redux를 사용하여, 등산코스를 추천하고 기록하는 서비스를 제공하는 웹사이트 구축(기획, 개발, 배포)
-- ‘산길’은 유저들이 모여 등산코스를 추천하고 기록하는 서비스로, 등산하기 전에 등산 모임을 만들어 같이 등산할 파티를 구성해 같이 등산을 진행하고 피드공유도 할 수 있습니다
+- ‘산길’은 유저들이 모여 등산코스를 추천하고 기록하는 서비스입니다. <br>
+등산 모임을 만들어 같이 등산할 파티를 구성해 같이 등산을 진행하고 피드도 공유해보세요!
 
-### 프로젝트 소개
+## Introduction
 **프로젝트 기간**<br>
 2022.04.22 - 2022.06.03 (6주)
 
@@ -18,9 +19,49 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 - [Github frontend repo](https://github.com/SanGil-Project/SanGil_FE)
 - [Team notion](https://www.notion.so/4bc091b8477f44a3a14b164b8599a76f?v=ea4b50a3ab81410f88b7e31e660a1415)
 - [시연영상](https://youtu.be/FaJjhkxgDtU)
-- React, Redux, axios, Styled-components, sockjs, stomp, react-kakao-maps-sdk
 
-## Slack / Chat Function Clone
+## Features
+- 제공페이지 : 로그인, 메인페이지, 마이페이지, 검색페이지(산검색), 동호회페이지, 트랙킹페이지, 피드페이지) 
+- 카카오톡, 네이버, 구글 api를 이용한 소셜로그인
+- 유저의 개인정보 수정 및 타이틀 관리가 가능한 마이페이지 
+- axios와 redux를 통해 기본적인 CRUD 및 정렬기능
+- kakaomap api와 geolocation를 사용해 위치 기반 서비스를 포함한 맵트랙킹 기능과 검색기능
+- 웹소켓을 통해 실시간 채팅기능
+- 모바일 환경에서 최적화를 위한 PWA 적용
+
+**담당기능**
+- SocialOauth를 활용해 소셜로그인(카카오, 네이버, 구글) 구현
+- 유저의 개인정보 수정, 개인활동 관리, 타이틀 관리가 가능한 마이페이지
+- 산 정보에대한 검색기능을 통해 검색한 리스트를 보여주는 검색페이지 
+- 모임에대한 기본적인 CRUD(리스트를 확인, 생성, 수정, 삭제)가 가능하고, 원하는 모임을 검색하는 기능을 제공하는 동호회페이지
+- react-kakao-maps-sdk 를 사용한 커스텀 오버레이로, 지도위에 직관적이고 브랜드에 적절한 UI(마커, 인포윈도우) 적용
+- SockJs 와 Stomp 를 사용하여 웹 소켓을 구현해, 모집된 등산 모임 인원별로 실시간 채팅을 가능하게 해주는 서비스
+- 반응형 웹서비스 구현을 위한 반응형 css 작업
+
+## Libraries
+- React
+- Redux
+- axios
+- react-router-dom
+- styled-components
+- sockjs
+- stomp
+- react-kakao-maps-sdk
+- react-datepicker
+- lodash
+- immer
+
+## 🔥 Front-end 이슈 및 트러블슈팅
+
+#### Axios Interceptor - <a href="https://github.com/SanGil-Project/SanGil_FE/wiki/Axios-Interceptor">WIKI</a>
+
+#### wakeLock api - <a href="https://github.com/SanGil-Project/SanGil_FE/wiki/wakeLock-api">WIKI</a>
+
+#### 이벤트 버블링 - <a href="https://github.com/SanGil-Project/SanGil_FE/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B2%84%EB%B8%94%EB%A7%81">WIKI</a>
+
+<br>
+
+# Slack / Chat Function Clone
 react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 - [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
 - React, Redux, axios, Styled-components, sockjs, stomp
