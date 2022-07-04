@@ -1,5 +1,6 @@
 <br>
-# Project List<br>
+
+# Project List
 
 [- 산길(22.04.22-22.06.03) / 팀프로젝트](#⭐-산길-(팀프로젝트))<br>
 [- Slack 클론 코딩(22.04.15-22.04.21) / 팀프로젝트](#⭐-Slack-Clone-Coding-(팀프로젝트))<br>
