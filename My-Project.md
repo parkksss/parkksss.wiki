@@ -16,13 +16,13 @@
 등산 모임을 만들어 같이 등산할 파티를 구성해 같이 등산을 진행하고 피드도 공유해보세요!
 
 ## Introduction
-**프로젝트 기간**<br>
+**🗓 프로젝트 기간**<br>
 2022.04.22 - 2022.06.03 (6주)
 
-**팀 구성**<br>
+**💬 팀 구성**<br>
 Front-End(2명), Back-End(3명), 디자이너(2명)
 
-**link**
+**🔗 link**
 - [웹사이트](https://산길.com)
 - [Github frontend repo](https://github.com/SanGil-Project/SanGil_FE)
 - [Team notion](https://www.notion.so/4bc091b8477f44a3a14b164b8599a76f?v=ea4b50a3ab81410f88b7e31e660a1415)
@@ -37,7 +37,7 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 - 웹소켓(sockjs, stomp)을 통해 실시간 채팅기능
 - 모바일 환경에서 최적화를 위한 PWA 적용
 
-**담당기능**
+**🙋‍♀️ 담당기능**
 - SocialOauth를 활용해 소셜로그인(카카오, 네이버, 구글) 구현
 - 유저의 개인정보 수정, 개인활동 관리, 타이틀 관리가 가능한 마이페이지
 - 산 정보에대한 검색기능을 통해 검색한 리스트를 보여주는 검색페이지 
@@ -45,6 +45,8 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 - react-kakao-maps-sdk 를 사용한 커스텀 오버레이로, 지도위에 직관적이고 브랜드에 적절한 UI(마커, 인포윈도우) 적용
 - SockJs 와 Stomp 를 사용하여 웹 소켓을 구현해, 모집된 등산 모임 인원별로 실시간 채팅을 가능하게 해주는 서비스
 - 반응형 웹서비스 구현을 위한 반응형 css 작업
+- IntersectionObserver API를 사용한 무한스크롤 구현
+
 
 ## Libraries
 - React
@@ -70,18 +72,20 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 <br>
 
 # 2. Slack Clone Coding (팀프로젝트)
-<img width="984" alt="slackClone_project_mainImg" src="https://user-images.githubusercontent.com/91959791/177121131-03bf26f5-d95d-441c-a7f0-418a6ccf3446.png">
 
-react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
+![SlackClone_project_mainImg](https://user-images.githubusercontent.com/91959791/177121131-03bf26f5-d95d-441c-a7f0-418a6ccf3446.png)
+
+- 협업을 위한 플랫폼 Slack의 채팅기능 클론 코딩 
+- react와 axios, redux를 사용하여 채팅방을 생성하고, 웹소켓(sockjs, stomp)을 통해 실시간 채팅을 구현
 
 ## Introduction
-**프로젝트 기간**<br>
+**🗓 프로젝트 기간**<br>
 2022.04.15 - 2022.04.21 (1주)
 
-**팀 구성**<br>
+**💬 팀 구성**<br>
 Front-End(2명), Back-End(3명)
 
-**link**<br>
+**🔗 link**<br>
 [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
 
 ## Features
@@ -91,11 +95,11 @@ Front-End(2명), Back-End(3명)
 - axios와 redux를 통해 기본적인 CRUD 기능
 - 웹소켓(sockjs, stomp)을 통해 실시간 채팅기능
 
-**담당기능**
+**🙋‍♀️ 담당기능**
 - 메인페이지, 마이페이지
 - 모달작업 
 - 채팅방 생성
-- 전체적인 디자인과, 반응형 웹사이트를 기반으로 하는 전반적인 css 작업 구현을 위한 css 작업
+- 반응형 웹사이트를 기반으로 하는 전반적인 뷰의 구현을 위한 css 작업
 
 ## Libraries
 - React
@@ -110,25 +114,25 @@ Front-End(2명), Back-End(3명)
 <br>
 
 # 3. Eye travel (미니 팀프로젝트)
-react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
+react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트 구축
 
 ## Introduction
-**프로젝트 기간**<br>
+**🗓 프로젝트 기간**<br>
 2022.04.08 - 2022.04.14 (1주)
 
-**팀 구성**<br>
+**💬 팀 구성**<br>
 Front-End(2명), Back-End(3명)
 
-**link**<br>
+**🔗 link**<br>
 [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
 
 ## Features
-- 제공페이지 : 로그인, 회원가입, 메인페이지, 마이페이지, 채팅방 
+- 제공페이지 : 로그인, 회원가입, 메인페이지, 피드리스트페이지, 피드 작성&수정 페이지 
 - JWT를 활용한 회원가입 & 로그인
 - 유저의 개인정보(닉네임, 프로필사진) 수정기능을 제공하는 마이페이지 
 - axios와 redux를 통해 기본적인 CRUD 기능
 
-**담당기능**
+**🙋‍♀️ 담당기능**
 - 로그인, 회원가입
 - 모달작업 
 - 채팅방 생성
