@@ -51,7 +51,7 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 - lodash
 - immer
 
-## Front-end Issue & Trouble-shooting
+## Issue & Trouble shooting
 
 #### Axios Interceptor - <a href="https://github.com/SanGil-Project/SanGil_FE/wiki/Axios-Interceptor">WIKI</a>
 
@@ -63,5 +63,43 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 
 # ⭐ Slack Clone Coding(팀프로젝트)
 react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
-- [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
-- React, Redux, axios, Styled-components, sockjs, stomp
+
+## Introduction
+**프로젝트 기간**<br>
+2022.04.15 - 2022.04.21 (1주)
+
+**팀 구성**<br>
+Front-End(2명), Back-End(3명)
+
+**link**
+[Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
+
+## Features
+- 제공페이지 : 로그인, 메인페이지, 마이페이지, 검색페이지(산검색), 동호회페이지, 트랙킹페이지, 피드페이지) 
+- 카카오톡, 네이버, 구글 api를 이용한 소셜로그인
+- 유저의 개인정보 수정 및 타이틀 관리가 가능한 마이페이지 
+- axios와 redux를 통해 기본적인 CRUD 및 정렬기능
+- kakaomap api와 geolocation를 사용해 위치 기반 서비스를 포함한 맵트랙킹 기능과 검색기능
+- 웹소켓을 통해 실시간 채팅기능
+- 모바일 환경에서 최적화를 위한 PWA 적용
+
+**담당기능**
+- SocialOauth를 활용해 소셜로그인(카카오, 네이버, 구글) 구현
+- 유저의 개인정보 수정, 개인활동 관리, 타이틀 관리가 가능한 마이페이지
+- 산 정보에대한 검색기능을 통해 검색한 리스트를 보여주는 검색페이지 
+- 모임에대한 기본적인 CRUD(리스트를 확인, 생성, 수정, 삭제)가 가능하고, 원하는 모임을 검색하는 기능을 제공하는 동호회페이지
+- react-kakao-maps-sdk 를 사용한 커스텀 오버레이로, 지도위에 직관적이고 브랜드에 적절한 UI(마커, 인포윈도우) 적용
+- SockJs 와 Stomp 를 사용하여 웹 소켓을 구현해, 모집된 등산 모임 인원별로 실시간 채팅을 가능하게 해주는 서비스
+- 반응형 웹서비스 구현을 위한 반응형 css 작업
+
+## Libraries
+- React
+- Redux
+- axios
+- react-router-dom
+- styled-components
+- sockjs
+- stomp
+
+## Issue & Trouble shooting
+
