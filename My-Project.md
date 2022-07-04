@@ -71,7 +71,7 @@ react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 **팀 구성**<br>
 Front-End(2명), Back-End(3명)
 
-**link**
+**link**<br>
 [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
 
 ## Features
