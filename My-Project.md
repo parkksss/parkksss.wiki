@@ -6,7 +6,7 @@
 
 <br>
 
-# 산길 (팀프로젝트)
+# [산길 / 팀프로젝트]
 ![sangil_project_mainImg](https://user-images.githubusercontent.com/91959791/177091693-6975f34a-deb8-4994-bfbe-c3771d779787.png)
 
 
