@@ -96,5 +96,40 @@ Front-End(2명), Back-End(3명)
 - sockjs
 - stomp
 
-## Issue & Trouble shooting
+
+<br>
+
+# ⭐  (미니 팀프로젝트)
+react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
+
+## Introduction
+**프로젝트 기간**<br>
+2022.04.08 - 2022.04.14 (1주)
+
+**팀 구성**<br>
+Front-End(2명), Back-End(3명)
+
+**link**<br>
+[Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
+
+## Features
+- 제공페이지 : 로그인, 회원가입, 메인페이지, 마이페이지, 채팅방 
+- JWT를 활용한 회원가입 & 로그인
+- 유저의 개인정보(닉네임, 프로필사진) 수정기능을 제공하는 마이페이지 
+- axios와 redux를 통해 기본적인 CRUD 기능
+
+**담당기능**
+- 로그인, 회원가입
+- 모달작업 
+- 채팅방 생성
+- 전체적인 디자인과, 반응형 웹사이트를 기반으로 하는 전반적인 css 작업 구현을 위한 css 작업
+
+## Libraries
+- React
+- Redux
+- axios
+- react-router-dom
+- styled-components
+
+
 
