@@ -70,6 +70,8 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 <br>
 
 # 2. Slack Clone Coding (팀프로젝트)
+![slack_logo](https://user-images.githubusercontent.com/91959791/177120420-6096bd35-85a8-4571-8f96-1291f9498214.svg)
+
 react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 
 ## Introduction
