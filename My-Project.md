@@ -86,20 +86,21 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 Front-End(2명), Back-End(3명)
 
 **🔗 link**<br>
-[Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
+- [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
+- [Team notion](https://www.notion.so/5-Slack-43686a405ad94b61a6b52467f5f42dc5)
 
 ## Features
 - 제공페이지 : 로그인, 회원가입, 메인페이지, 마이페이지, 채팅방 
-- 로그인, 회원가입 기능
+- 회원가입, 로그인 기능
 - 유저의 개인정보(닉네임, 프로필사진) 수정기능을 제공하는 마이페이지 
-- axios와 redux를 통해 기본적인 CRUD 기능
-- 웹소켓(sockjs, stomp)을 통해 실시간 채팅기능
+- 채팅방 생성, 입장, 이전채팅조회
+- 웹소켓(sockjs, stomp)을 통한 실시간 채팅
 
 **🙋‍♀️ 담당기능**
-- 메인페이지, 마이페이지
-- 모달작업 
-- 채팅방 생성
-- 반응형 웹사이트를 기반으로 하는 전반적인 뷰의 구현을 위한 css 작업
+- 프로필 사진 업로드와 개인정보 수정이 가능한 마이페이지
+- 모달작업(마이페이지, alert창) 
+- 채팅방 생성, 이전 채팅리스트 조회 기능
+- 반응형 웹사이트를 기반으로 하는 뷰의 구현을 위한 css 작업(전체페이지)
 
 ## Libraries
 - React
@@ -109,12 +110,16 @@ Front-End(2명), Back-End(3명)
 - styled-components
 - sockjs
 - stomp
+- mui
 
 
 <br>
 
 # 3. Eye travel (미니 팀프로젝트)
-react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트 구축
+![eyeTravel_project_mainImg](https://user-images.githubusercontent.com/91959791/177128851-ff32b7b2-db18-473d-b3fd-10e7d8c68d24.png)
+- 사용자들이 각자의 여행피드를 공유하며, 눈으로 여행하는 즐거움, 힐링을 경험할 수 있는 웹 어플리케이션
+- react와 axios, redux를 사용하여 기본적인 CRUD 기능이 가능한 웹사이트
+
 
 ## Introduction
 **🗓 프로젝트 기간**<br>
@@ -124,19 +129,19 @@ react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 Front-End(2명), Back-End(3명)
 
 **🔗 link**<br>
-[Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
+- [Github frontend repo](https://github.com/trip-miniproject-team8/TripFrontEnd)
+- [Team notion](https://amethyst-hail-237.notion.site/Eye-Travel-998f3273e0bf4185a7912127e15b7594)
 
 ## Features
-- 제공페이지 : 로그인, 회원가입, 메인페이지, 피드리스트페이지, 피드 작성&수정 페이지 
+- 제공페이지 : 로그인, 회원가입, 메인페이지(피드 리스트페이지), 마이페이지, 피드 작성&수정 페이지, 피드 상세페이지
 - JWT를 활용한 회원가입 & 로그인
-- 유저의 개인정보(닉네임, 프로필사진) 수정기능을 제공하는 마이페이지 
+- 유저의 개인정보(닉네임, 프로필사진) 업로드 & 수정 가능
 - axios와 redux를 통해 기본적인 CRUD 기능
 
 **🙋‍♀️ 담당기능**
-- 로그인, 회원가입
-- 모달작업 
-- 채팅방 생성
-- 전체적인 디자인과, 반응형 웹사이트를 기반으로 하는 전반적인 css 작업 구현을 위한 css 작업
+- 로그인, 회원가입, 메인페이지, 마이페이지, 피드 상세페이지
+- axios와 redux를 통해 기본적인 CRUD 기능
+- 반응형 웹사이트를 기반으로 하는 뷰의 구현을 위한 css 작업(전체페이지)
 
 ## Libraries
 - React
