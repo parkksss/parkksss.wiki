@@ -1,12 +1,12 @@
 # Project List
 
-[산길(22.04.22-22.06.03) / 팀프로젝트](#산길-팀프로젝트-⭐)<br>
+[산길(22.04.22-22.06.03) / 팀프로젝트](#산길-팀프로젝트)<br>
 [Slack 클론 코딩(22.04.15-22.04.21) / 팀프로젝트](#slack-clone-coding-팀프로젝트)<br>
 [Eyetravel(22.04.8-22.04.14) / 팀프로젝트](#eye-travel-(미니-팀프로젝트))<br>
 
 <br>
 
-# 산길 (팀프로젝트) ⭐
+# 산길 (팀프로젝트)
 ![sangil_project_mainImg](https://user-images.githubusercontent.com/91959791/177091693-6975f34a-deb8-4994-bfbe-c3771d779787.png)
 
 
@@ -69,7 +69,7 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 
 <br>
 
-# Slack Clone Coding (팀프로젝트) ⭐
+# Slack Clone Coding (팀프로젝트)
 react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 
 ## Introduction
@@ -107,7 +107,7 @@ Front-End(2명), Back-End(3명)
 
 <br>
 
-# Eye travel (미니 팀프로젝트) ⭐
+# Eye travel (미니 팀프로젝트)
 react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 
 ## Introduction
