@@ -51,7 +51,7 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 - lodash
 - immer
 
-## 🔥 Front-end 이슈 및 트러블슈팅
+## Front-end Issue & Trouble-shooting
 
 #### Axios Interceptor - <a href="https://github.com/SanGil-Project/SanGil_FE/wiki/Axios-Interceptor">WIKI</a>
 
@@ -61,7 +61,7 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 
 <br>
 
-# Slack / Chat Function Clone
+# ⭐ Slack (팀프로젝트 / 채팅 기능 클론 코딩)
 react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 - [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
 - React, Redux, axios, Styled-components, sockjs, stomp
