@@ -1,6 +1,8 @@
 <br>
 
 # ⭐ 산길 (팀프로젝트)
+![sangil_project_mainImg](https://user-images.githubusercontent.com/91959791/177091693-6975f34a-deb8-4994-bfbe-c3771d779787.png)
+
 
 - 전국 등산인을 위한 등산모임 및 맵트랙킹 서비스
 - react와 axios, redux를 사용하여, 등산코스를 추천하고 기록하는 서비스를 제공하는 웹사이트 구축(기획, 개발, 배포)
