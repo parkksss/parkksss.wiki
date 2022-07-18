@@ -63,5 +63,10 @@ react와 axios, redux를 사용하여 Slack의 채팅 기능 클론 프로젝트
 - [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
 - React, Redux, axios, Styled-components, sockjs, stomp
 
+**Eye Travel**<br>
+react와 axios, redux를 사용하여 기본적인 CRUD 기능이 가능한 웹사이트
+- [Github frontend repo](https://github.com/Hanghae99/Slack_Clone_FE)
+- React, Redux, axios, Styled-components, sockjs, stomp
+
 <br>
 
