@@ -47,6 +47,11 @@
 <br>
 
 ## PROJECT
+
+[👉 프로젝트들의 자세한 소개 👈](https://github.com/parkksss/parkksss/wiki/My-Project) 
+
+<br>
+
 **산길**<br>
 react와 axios, redux를 사용하여, 등산코스를 추천하고 기록하는 서비스를 제공하는 웹사이트 구축(기획, 개발, 배포)
 - https://산길.com
