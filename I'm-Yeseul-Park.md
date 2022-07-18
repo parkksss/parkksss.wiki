@@ -1,6 +1,8 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=Yeseul%20Park%20,%20FE%20developer&fontSize=60&animation=fadeIn&fontAlignY=38&desc=developer%20who%20knows%20the%20value%20of%20being%20together!&descAlignY=51&descAlign=65)
 
-## 안녕하세요, 새싹개발자 박예슬입니다. <br>
+## INTRODUCE
+
+**🌱 안녕하세요, 새싹개발자 박예슬입니다 🌱**<br>
 
 **일하는 속에서 배우고 성장할 수 있는 삶을 추구합니다.** <br>
 새로운 것을 배우고 알아가는 것은 저 자신에게 보람이 되고, 어떤 일을 하는 데 있어 더욱 적극적으로 임할 수 있는 원동력이 됩니다. 또한 스스로의 마음가짐만 있다면 아무리 작은 일, 단순한 일에서도 삶의 지혜와 자신이 성장 할 수 있는 밑거름을 배울 수 있다고 믿습니다.
@@ -19,15 +21,19 @@
 
 - JavaScript 언어를 바탕으로 React 라이브러리를 활용해 프로젝트를 만들어가는 실습위주의 학습 진행
 - 3번의 팀프로젝트에서 REST API를 활용한 서비스를 개발하기 위해, axios를 사용하여 서버와 연결 경험
+- React, Axios, Redux 를 기반으로 서버와의 REST API 연결 후, 기본적인 CRUD 기능 구현
 - 프로젝트의 기획, 설계, 개발, 배포 등의 과정에 적극적으로 참여하여, 실제 프로젝트의 전반적인 흐름에 대한 이해도 증가
-- back-end 개발자, 디자이너와의 협업을 위해, Figma, Github, notion 등 다양한 툴을 사용
-- 
+- Back-end 개발자, 디자이너와의 협업을 위해, Figma, Github, notion 등 다양한 툴을 사용하고, 커뮤니케이션 능력 향상
+- MVP를 개발하고, UT(사용성 테스트)를 통해 서비스를 개선
+- AWS의 CS3, CloudFront를 활용한 클라우드 서버 구축 및 배포
+- SocialOauth를 활용해 소셜로그인(카카오, 네이버, 구글) 구현
+- Websocket(Stomp, SockJs)을 이용한 실시간 채팅 구현
 
 **토이프로젝트 / 22.07 -**
 
 - 인스타그램 웹페이지 클론 프로젝트를 위한 스터디
 - TypeScript, react-query 등 새로운 기술을 학습하고, 기술숙달을 위한 팀 프로젝트
-- frontend(3명)+backend(3명)으로 구성돼, 현재 기획단계에 있음
+- frontend(3명)+backend(3명)으로 구성돼, 현재 API 설계 단계에 있음
 
 <br>
 
