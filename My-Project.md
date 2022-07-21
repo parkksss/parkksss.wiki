@@ -162,6 +162,7 @@ Front-End(2명), Back-End(3명)
 Front-End(2명), Back-End(3명)
 
 **🔗 link**<br>
+- [시연영상](https://www.youtube.com/watch?v=UtMJc3_kFg0)
 - [Github frontend repo](https://github.com/trip-miniproject-team8/TripFrontEnd)
 - [Team notion](https://amethyst-hail-237.notion.site/Eye-Travel-998f3273e0bf4185a7912127e15b7594)
 
