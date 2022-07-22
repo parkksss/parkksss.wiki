@@ -5,12 +5,20 @@
 
 ## [① Basic study](https://github.com/parkksss/Study/tree/main/Basic)
 
+- `Computer Science 🔥`
 - `HTML/CSS 🔥`
 - `JavaScript 🔥`
 - `TypeScript 🔥`
 - `React 🔥`
 
-## [② CS / Interview](https://github.com/parkksss/Study/tree/main/CS)
+## [② Data Structure / Algorithm](https://github.com/parkksss/Study/tree/main/Data_Structure)
+
+- `Theory 🔥`
+- `Coding test 🔥`
+  - Programmers
+  - Baekjoon
+
+## [③ Interview](https://github.com/parkksss/Study/tree/main/Interview)
 
 - `Computer Science 🔥`
 - `HTML/CSS 🔥`
@@ -18,11 +26,5 @@
 - `React 🔥`
 - `Data Structure 🔥`
 
-## [③ Data Structure / Algorithm](https://github.com/parkksss/Study/tree/main/Data_Structure)
-
-- `Theory 🔥`
-- `Coding test 🔥`
-  - Programmers
-  - Baekjoon
 
 
