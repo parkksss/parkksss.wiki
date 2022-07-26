@@ -45,7 +45,7 @@ Front-End(2명), Back-End(3명), 디자이너(2명)
 - react-kakao-maps-sdk 를 사용한 커스텀 오버레이로, 지도위에 직관적이고 브랜드에 적절한 UI(마커, 인포윈도우) 적용
 - SockJs 와 Stomp 를 사용하여 웹 소켓을 구현해, 모집된 등산 모임 인원별로 실시간 채팅을 가능하게 해주는 서비스
 - 반응형 웹서비스 구현을 위한 반응형 css 작업
-- IntersectionObserver API를 사용한 무한스크롤 구현
+- IntersectionObserver API를 사용한 무한스크롤 구현 ([코드 링크](https://velog.io/@parkksss/sparta-79-TIL))
 
 
 ## Libraries
