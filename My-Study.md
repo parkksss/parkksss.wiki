@@ -1,7 +1,7 @@
 
 # A record of what I studied
 
-[👉 My study record : Github repo](https://github.com/parkksss/Study)
+[👉 My study record : Github repo](https://github.com/parkksss/Study)<br>
 [👉 private study room : Notion](https://ripe-pincushion-3a9.notion.site/Yeseul-s-Study-Room-7a71b23d755346949cf722a72beb4c63)
 
 ## [① Basic study](https://github.com/parkksss/Study/tree/main/Basic)
